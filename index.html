@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!--
+  index.html — the page your browser opens.
+
+  This file does very little on purpose:
+    1. Loads the Phaser 3 game library from the internet (a "CDN").
+    2. Loads OUR game files, one <script> tag per file.
+    3. Gives the game an empty <div> to draw itself into.
+
+  ⚠️ ORDER MATTERS! A file can only use things defined in files loaded
+  ABOVE it. That's why:
+    - phaser.min.js comes first (everyone uses Phaser)
+    - state.js and ui.js come next (every scene uses them)
+    - the scenes come next
+    - main.js comes LAST (it needs all the scenes to exist)
+
+  If you add a new .js file, add a <script> tag for it here, in the right spot.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penguin's Polar Parlor</title>
+    <style>
+      /* Center the game on a dark blue page. */
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0b1d33;
+      }
+      #game {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Phaser draws the game inside this div (see "parent" in src/main.js). -->
+    <div id="game"></div>
+
+    <!-- 1. The Phaser library (version pinned so it never changes under us). -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
+
+    <!-- 2. Shared helpers used by every scene. -->
+    <script src="src/state.js"></script>
+    <script src="src/ui.js"></script>
+
+    <!-- 3. The scenes (screens) of the game. -->
+    <script src="src/scenes/TitleScene.js"></script>
+    <script src="src/scenes/OrderScene.js"></script>
+    <script src="src/scenes/BuildScene.js"></script>
+    <script src="src/scenes/SkateScene.js"></script>
+    <script src="src/scenes/ResultsScene.js"></script>
+
+    <!-- 4. Starts the game. Must be last! -->
+    <script src="src/main.js"></script>
+  </body>
+</html>
