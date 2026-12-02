@@ -183,3 +183,4 @@ We use **Phaser 3.90**. When googling, add "Phaser 3" to your search: a lot of o
 Add yourself here in your first pull request! Copy the line below and fill it in:
 
 - **Annie** (`@annie-l1123`): *Afican has penguins --Soumya*
+- **Aashrita Koyyalamudi** (`@aashritak15`): *male emperor penguins can go up to 115 days without eating*
